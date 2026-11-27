@@ -183,7 +183,12 @@ O terminal imprime `modelo_selecionado` (esperado `modelo2`), as partições
 (quadrático: RMSE 188,09 temporal e 204,25 espacial; R² ≈ 0,29 em ambos).
 
 O identificador da execução (`pfthm_recal_<UTC>`) muda a cada rodada; isso é
-esperado e não afeta coeficientes nem métricas.
+esperado e não afeta coeficientes nem métricas. Em validação de reprodução
+(2026-11-20), a tabela `predicoes_pfthm_recalibradas.parquet` saiu idêntica à
+publicada em todas as 39.750 × 22 colunas (exceto `versao_modelo`); no JSON, os
+coeficientes e métricas diferem apenas por ruído de ponto flutuante do solver
+(máximo 1,6e-12 µg/L, nos interceptos por ponto do modelo misto). Compare com
+arredondamento, não com igualdade textual do JSON.
 
 ## 7. Verificar que as conclusões foram reproduzidas
 
