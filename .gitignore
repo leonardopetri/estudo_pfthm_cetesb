@@ -43,6 +43,7 @@ logs/
 *.swp
 *.swo
 *~
+*/**/ROTEIRO_APRESENTACAO.md
 
 # Operating system files
 .DS_Store
